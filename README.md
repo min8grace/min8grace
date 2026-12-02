@@ -51,7 +51,7 @@ integration, and artificial intelligence.
 | Software Architecture | Clean Architecture, Onion Architecture, Layered Architecture |
 | Enterprise Integration | Boomi iPaaS, ETL, REST APIs, SOAP, RFC |
 | Enterprise Systems | SAP ERP, SYSPRO, WMS, MES |
-| DevOps & Version Control | Azure DevOps, Git, GitHub Flow |
+| DevOps & Version Control | Azure DevOps, Git, GitHub Flow, CI/CD |
 | Methodologies | Agile, Scrum |
 
 ## 🚀 Selected Projects
