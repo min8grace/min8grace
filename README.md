@@ -6,6 +6,9 @@
 **15+ years of professional experience in software development,
 enterprise integration, and business systems.**
 
+Software & Integration Architecture | .NET | REST/SOAP APIs |
+Event-Driven Architecture | Boomi iPaaS | SQL Server
+
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet)
 ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor)
