@@ -47,20 +47,29 @@ with an interest in combining software engineering,
 distributed systems, enterprise integration, and AI.
 
 
-## 🛠️ Technical Skills
 
-| Category | Technologies |
+## 🛠️ Technical Expertise
+
+| Category | Technologies & Competencies |
 |---|---|
-| Programming Languages | C#, Java, JavaScript, SAP ABAP |
-| Backend Development | ASP.NET Core, Web API, MVC, REST, SOAP |
+| Programming Languages | C#, Java, JavaScript, T-SQL |
+| Backend Development | .NET, ASP.NET Core, Web API, MVC, REST, SOAP |
 | Frontend Development | Blazor, React.js, Bootstrap |
-| Desktop Development | .NET MAUI Blazor Hybrid, Windows |
-| Database & ORM | MS SQL Server, Entity Framework, Dapper, Stored Procedures |
-| Software Architecture | Clean Architecture, Onion Architecture, Layered Architecture |
-| Enterprise Integration | Boomi iPaaS, ETL, REST APIs, SOAP, RFC |
-| Enterprise Systems | SAP ERP, SYSPRO, WMS, MES |
-| DevOps & Version Control | Azure DevOps, Git, GitHub Flow, CI/CD |
-| Methodologies | Agile, Scrum |
+| Desktop Development | .NET MAUI Blazor Hybrid, WinForms |
+| Software Architecture | Clean Architecture, Onion Architecture, Layered Architecture, Separation of Concerns |
+| Integration Architecture | Event-Driven Architecture, Inbox/Outbox Pattern, API-First Design, Canonical Data Models, Loose Coupling |
+| Integration Observability | Correlation IDs, Lifecycle Tracking, Structured Error Handling, Transaction Monitoring |
+| Integration Engineering | Boomi iPaaS, EDI, Microsoft BizTalk, REST/SOAP APIs, JSON, XML, Data Mapping |
+| Database Engineering | SQL Server, T-SQL, Stored Procedures, Views, Functions, Dynamic SQL, Performance Optimization |
+| Data Access | Entity Framework, Dapper |
+| Data Engineering | SSIS, ETL, Data Transformation, Data Validation, Incremental Data Processing |
+| Reporting & Analytics | SSRS, Report Builder, Crystal Reports, Power BI |
+| DevOps & Version Control | Azure DevOps, Azure Repos, Git, GitHub Flow, CI/CD, TFS |
+| Enterprise Applications | SAP ERP, SYSPRO, WMS, MES |
+| Additional Enterprise Technologies | SAP ABAP, BAPI, BAdI, RFC, BW, XI |
+| Development Methodologies | Agile, Scrum, Object-Oriented Analysis and Design |
+| Current Academic Focus | Artificial Intelligence, Machine Learning, Software Architecture |
+
 
 ## 🚀 Selected Projects
 
