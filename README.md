@@ -13,31 +13,39 @@ enterprise integration, and business systems.**
 ![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=flat-square&logo=sap)
 ![Boomi](https://img.shields.io/badge/Boomi-iPaaS-blue?style=flat-square)
 
+
 ## 👨‍💻 About Me
 
 Software engineering and enterprise integration professional
-with 15+ years of experience across application development,
-legacy system modernization, enterprise integration, and
-business systems analysis.
+with 15+ years of combined experience in application
+development, integration engineering, software architecture,
+and business systems analysis.
 
-My experience spans full-stack application development,
-backend engineering, software architecture, RESTful APIs,
-and enterprise system integration.
+My technical background spans full-stack development,
+backend engineering, database development, enterprise
+integration, and legacy application modernization using
+C#, .NET, SQL Server, and enterprise integration platforms.
 
-I have contributed to building applications from the ground
-up, implementing Clean and Onion Architecture, and
-modernizing legacy applications using the Microsoft .NET
-technology stack.
+I have experience building applications from the ground up
+using Clean and Onion Architecture, developing RESTful APIs,
+and modernizing legacy applications using ASP.NET Core,
+Blazor, and .NET MAUI Blazor Hybrid.
 
-I also bring over 10 years of experience in enterprise
-systems and integration across SAP and SYSPRO environments,
-connecting ERP, WMS, MES, and external business applications
-through APIs, ETL processes, and Boomi iPaaS.
+My integration architecture experience includes event-driven
+design, Inbox/Outbox patterns, watermark-based change
+detection, canonical data models, API-first integration,
+and end-to-end transaction observability.
 
-I am currently pursuing graduate studies in Computer Science
-at Georgia Tech, specializing in Machine Learning, with an
-interest in combining software engineering, enterprise
-integration, and artificial intelligence.
+I also bring extensive experience integrating enterprise
+applications across ERP, EDI, WMS, MES, and external
+business systems using Boomi iPaaS, Microsoft BizTalk,
+REST/SOAP APIs, and ETL pipelines.
+
+I am currently pursuing a Master's degree in Computer
+Science at Georgia Tech, specializing in Machine Learning,
+with an interest in combining software engineering,
+distributed systems, enterprise integration, and AI.
+
 
 ## 🛠️ Technical Skills
 
@@ -56,20 +64,43 @@ integration, and artificial intelligence.
 
 ## 🚀 Selected Projects
 
-### Church Management System
+### Event-Driven EDI & Enterprise Integration Architecture
 
-Greenfield application development using the Microsoft
-.NET technology stack.
+Designed an enterprise integration architecture to improve
+the reliability, maintainability, observability, and
+scalability of B2B EDI and enterprise data exchange.
 
-- Contributed to application development from inception,
-  with a primary focus on backend development.
-- Applied Clean and Onion Architecture principles.
-- Implemented separation of concerns across application layers.
-- Integrated frontend and backend through RESTful APIs.
-- Used Entity Framework for data persistence.
+- Designed an event-driven integration architecture using
+  the Inbox/Outbox pattern as an alternative to traditional
+  staging-table approaches.
 
-**Technologies:** ASP.NET, Entity Framework, RESTful APIs,
-Clean Architecture, Onion Architecture
+- Designed watermark-based change detection to support
+  incremental data processing and integration workflows.
+
+- Proposed API-first integration and loosely coupled
+  service boundaries to improve system interoperability
+  and maintainability.
+
+- Defined canonical and semantic data models to standardize
+  data exchange across ERP, EDI, WMS, MES, and external
+  business systems.
+
+- Designed end-to-end integration observability using
+  correlation IDs, lifecycle status tracking, processing
+  counts, and structured error messages.
+
+- Developed EDI and enterprise integration workflows
+  involving data mapping, transformation, REST APIs,
+  web services, and JSON/XML processing.
+
+**Architecture & Design Patterns:**
+Event-Driven Architecture, Inbox/Outbox Pattern,
+Canonical Data Model, API-First Design,
+Watermark-Based Change Detection, Integration Observability
+
+**Technologies:**
+C#, .NET, SQL Server, Boomi iPaaS, EDI,
+REST, SOAP, JSON, XML, ETL
 
 ### Touchscreen Lighting Control Application
 
@@ -85,26 +116,20 @@ designed for touchscreen panels.
 
 **Technologies:** ASP.NET, Blazor, C#
 
-### B2B EDI & Enterprise System Integration
+### Church Management System
 
-Enterprise integration between ERP systems and external
-business partners to automate business transactions and
-streamline data exchange.
+Greenfield application development using the Microsoft
+.NET technology stack.
 
-- Developed and maintained EDI integration workflows
-  between enterprise systems and external trading partners.
-- Implemented data mapping, transformation, and validation
-  to support standardized business document exchange.
-- Integrated business processes across ERP and external
-  applications.
-- Supported automated data exchange, error handling,
-  transaction monitoring, and troubleshooting.
-- Improved operational efficiency by reducing manual
-  data entry and supporting reliable system-to-system
-  communication.
+- Contributed to application development from inception,
+  with a primary focus on backend development.
+- Applied Clean and Onion Architecture principles.
+- Implemented separation of concerns across application layers.
+- Integrated frontend and backend through RESTful APIs.
+- Used Entity Framework for data persistence.
 
-**Technical Areas:** EDI, B2B Integration, Boomi iPaaS,
-ERP Integration, Data Mapping, ETL, SQL, API Integration
+**Technologies:** ASP.NET, Entity Framework, RESTful APIs,
+Clean Architecture, Onion Architecture
 
 ### Windows Desktop Application — Modernization PoC
 
