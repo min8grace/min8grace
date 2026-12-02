@@ -162,8 +162,7 @@ Current areas of interest:
 - AI and Machine Learning Applications
 
 ## 🤝 Connect with Me
-
-- [LinkedIn]([https://www.linkedin.com/in/davemin/])
+- [LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/davemin/))
 
 ---
 
