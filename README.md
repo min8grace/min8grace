@@ -85,6 +85,27 @@ designed for touchscreen panels.
 
 **Technologies:** ASP.NET, Blazor, C#
 
+### B2B EDI & Enterprise System Integration
+
+Enterprise integration between ERP systems and external
+business partners to automate business transactions and
+streamline data exchange.
+
+- Developed and maintained EDI integration workflows
+  between enterprise systems and external trading partners.
+- Implemented data mapping, transformation, and validation
+  to support standardized business document exchange.
+- Integrated business processes across ERP and external
+  applications.
+- Supported automated data exchange, error handling,
+  transaction monitoring, and troubleshooting.
+- Improved operational efficiency by reducing manual
+  data entry and supporting reliable system-to-system
+  communication.
+
+**Technical Areas:** EDI, B2B Integration, Boomi iPaaS,
+ERP Integration, Data Mapping, ETL, SQL, API Integration
+
 ### Windows Desktop Application — Modernization PoC
 
 Developed a .NET MAUI Blazor Hybrid proof of concept
@@ -142,7 +163,7 @@ Current areas of interest:
 
 ## 🤝 Connect with Me
 
-- [LinkedIn](YOUR_LINKEDIN_URL)
+- [LinkedIn]([https://www.linkedin.com/in/davemin/])
 
 ---
 
